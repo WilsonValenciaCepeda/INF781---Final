@@ -1,0 +1,49 @@
+{
+  "name": "securewallet-backend",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "nest build",
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "start:prod": "node dist/main",
+    "seed": "npx ts-node -r tsconfig-paths/register src/database/seeds/seed.ts",
+    "enable-mfa": "npx ts-node -r tsconfig-paths/register src/scripts/enable-mfa.ts",
+    "show-secret": "npx ts-node -r tsconfig-paths/register src/scripts/show-secret.ts",
+    "enable-mfa-user": "npx ts-node -r tsconfig-paths/register src/scripts/enable-mfa-user.ts",
+    "setup": "npx ts-node -r tsconfig-paths/register src/setup.ts"
+  },
+  "dependencies": {
+    "@nestjs/common": "^10.3.0",
+    "@nestjs/config": "^3.2.0",
+    "@nestjs/core": "^10.3.0",
+    "@nestjs/jwt": "^10.2.0",
+    "@nestjs/passport": "^10.0.3",
+    "@nestjs/platform-express": "^10.3.0",
+    "@nestjs/throttler": "^5.1.2",
+    "@nestjs/typeorm": "^10.0.2",
+    "bcrypt": "^5.1.1",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.1",
+    "helmet": "^7.1.0",
+    "passport": "^0.7.0",
+    "passport-jwt": "^4.0.1",
+    "pg": "^8.12.0",
+    "qrcode": "^1.5.4",
+    "reflect-metadata": "^0.2.1",
+    "rxjs": "^7.8.1",
+    "speakeasy": "^2.0.0",
+    "typeorm": "^0.3.20"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^10.3.0",
+    "@nestjs/schematics": "^10.1.0",
+    "@types/bcrypt": "^5.0.2",
+    "@types/node": "^20.11.0",
+    "@types/passport-jwt": "^4.0.1",
+    "@types/qrcode": "^1.5.6",
+    "@types/speakeasy": "^2.0.10",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.3.3"
+  }
+}

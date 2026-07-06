@@ -1,0 +1,314 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #f5f5f5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* ===== LAYOUT ===== */
+.max-w-md {
+  max-width: 28rem;
+}
+.max-w-4xl {
+  max-width: 56rem;
+}
+.max-w-6xl {
+  max-width: 72rem;
+}
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+.mt-10 {
+  margin-top: 2.5rem;
+}
+.mb-4 {
+  margin-bottom: 1rem;
+}
+.mb-6 {
+  margin-bottom: 1.5rem;
+}
+.p-2 {
+  padding: 0.5rem;
+}
+.p-4 {
+  padding: 1rem;
+}
+.p-6 {
+  padding: 1.5rem;
+}
+.p-8 {
+  padding: 2rem;
+}
+.w-full {
+  width: 100%;
+}
+.h-screen {
+  height: 100vh;
+}
+.gap-2 {
+  gap: 0.5rem;
+}
+.gap-4 {
+  gap: 1rem;
+}
+.gap-6 {
+  gap: 1.5rem;
+}
+
+/* ===== FLEXBOX ===== */
+.flex {
+  display: flex;
+}
+.flex-col {
+  flex-direction: column;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.justify-center {
+  justify-content: center;
+}
+.items-center {
+  align-items: center;
+}
+.text-center {
+  text-align: center;
+}
+.text-right {
+  text-align: right;
+}
+.space-y-2 > * + * {
+  margin-top: 0.5rem;
+}
+.space-y-4 > * + * {
+  margin-top: 1rem;
+}
+
+/* ===== TYPOGRAPHY ===== */
+.text-2xl {
+  font-size: 1.5rem;
+}
+.text-3xl {
+  font-size: 1.875rem;
+}
+.text-lg {
+  font-size: 1.125rem;
+}
+.text-sm {
+  font-size: 0.875rem;
+}
+.text-xs {
+  font-size: 0.75rem;
+}
+.font-bold {
+  font-weight: 700;
+}
+.font-semibold {
+  font-weight: 600;
+}
+.font-medium {
+  font-weight: 500;
+}
+.text-white {
+  color: white;
+}
+.text-blue-600 {
+  color: #2563eb;
+}
+.text-red-500 {
+  color: #ef4444;
+}
+.text-green-500 {
+  color: #22c55e;
+}
+.text-gray-500 {
+  color: #6b7280;
+}
+.text-gray-400 {
+  color: #9ca3af;
+}
+.text-yellow-300 {
+  color: #fcd34d;
+}
+
+/* ===== BACKGROUNDS ===== */
+.bg-white {
+  background: white;
+}
+.bg-blue-50 {
+  background: #eff6ff;
+}
+.bg-blue-500 {
+  background: #3b82f6;
+}
+.bg-blue-600 {
+  background: #2563eb;
+}
+.bg-green-500 {
+  background: #22c55e;
+}
+.bg-green-100 {
+  background: #dcfce7;
+}
+.bg-red-500 {
+  background: #ef4444;
+}
+.bg-red-100 {
+  background: #fee2e2;
+}
+.bg-gray-50 {
+  background: #f9fafb;
+}
+.bg-gray-100 {
+  background: #f3f4f6;
+}
+.bg-gray-200 {
+  background: #e5e7eb;
+}
+.bg-purple-100 {
+  background: #f3e8ff;
+}
+.bg-yellow-50 {
+  background: #fefce8;
+}
+.text-red-700 {
+  color: #b91c1c;
+}
+.text-green-700 {
+  color: #15803d;
+}
+.text-yellow-700 {
+  color: #a16207;
+}
+.text-purple-700 {
+  color: #6b21a8;
+}
+
+/* ===== BORDERS ===== */
+.border {
+  border: 1px solid #d1d5db;
+}
+.border-b {
+  border-bottom: 1px solid #e5e7eb;
+}
+.border-yellow-300 {
+  border-color: #fcd34d;
+}
+.rounded {
+  border-radius: 0.375rem;
+}
+.rounded-lg {
+  border-radius: 0.5rem;
+}
+
+/* ===== SHADOWS ===== */
+.shadow {
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+}
+.shadow-lg {
+  box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+}
+
+/* ===== HEADER ===== */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* ===== BUTTONS ===== */
+.hover\:bg-blue-600:hover {
+  background: #2563eb;
+}
+.hover\:bg-green-600:hover {
+  background: #16a34a;
+}
+.hover\:bg-red-600:hover {
+  background: #dc2626;
+}
+.hover\:bg-gray-300:hover {
+  background: #d1d5db;
+}
+.hover\:text-blue-200:hover {
+  color: #bfdbfe;
+}
+.transition {
+  transition: all 0.2s ease;
+}
+.px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+.px-6 {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+.py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+.py-3 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+/* ===== TABLES ===== */
+table {
+  border-collapse: collapse;
+}
+.overflow-x-auto {
+  overflow-x: auto;
+}
+.whitespace-nowrap {
+  white-space: nowrap;
+}
+
+/* ===== ADMIN PANEL ===== */
+.admin-tab {
+  cursor: pointer;
+}
+.admin-tab.active {
+  background: #3b82f6;
+  color: white;
+}
+.admin-tab.inactive {
+  background: #e5e7eb;
+}
+.admin-tab.inactive:hover {
+  background: #d1d5db;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 640px) {
+  .text-2xl {
+    font-size: 1.25rem;
+  }
+  .text-3xl {
+    font-size: 1.5rem;
+  }
+  .p-6 {
+    padding: 1rem;
+  }
+  .gap-4 {
+    gap: 0.5rem;
+  }
+  .flex-wrap {
+    flex-wrap: wrap;
+  }
+}
